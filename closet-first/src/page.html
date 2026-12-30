@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<link rel="canonical" href="{{url}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="옷장부터">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="{{image}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{h1}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{up}}assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{up}}assets/style.css">
+</head>
+<body data-fabric="{{fabric}}">
+<header><a class="name" href="{{up}}./">옷장부터</a></header>
+<main>
+<div class="work">
+<form class="tag" id="form">
+  <h1>{{h1}}</h1>
+  <fieldset><legend>사려는 옷</legend><div class="seg" id="garments"></div><div class="seg small" id="picks"></div></fieldset>
+  <fieldset><legend>사려는 이유</legend><div class="seg small" id="whys"></div></fieldset>
+  <fieldset><legend id="own-title">집에 있는 비슷한 옷</legend><p class="hint" id="example" hidden>예시로 한 벌을 넣어 뒀어요. 내 옷으로 바꿔 보세요.</p>
+  <div id="items"></div><button type="button" class="line" id="more">한 벌 더 넣기</button></fieldset>
+  <noscript><p>판정을 보려면 자바스크립트를 켜 주세요. 아래 AI 답변 근거는 그대로 볼 수 있습니다.</p></noscript>
+</form>
+<section class="tag result" id="result" aria-live="polite" aria-label="판정 결과" tabindex="-1"></section>
+</div>
+<section class="tag evidence" aria-labelledby="ev-title">
+  <h2 id="ev-title">AI 답변에 나온 이름</h2>
+  <p class="sub">답변에서 그 이름을 부른 AI의 수입니다. 품질이나 판매 순위가 아닙니다.<br>표시한 주의 답변만 셌습니다. GenRank.com 원문의 점수는 최근 4주 답변을 모은 것이라 숫자와 순서가 다를 수 있습니다.</p>
+  <div class="articles">{{articles}}</div>
+</section>
+<section class="finding">
+  <h2>{{finding}}</h2>
+  <p>{{finding_note}}</p>
+  <p class="src">{{finding_src}}</p>
+</section>
+</main>
+<footer><nav aria-label="옷 종류별 페이지"><ul>{{nav}}</ul></nav>
+<p>입력한 옷은 이 기기에만 저장됩니다. 세탁 방법은 옷의 케어라벨이 먼저입니다.</p></footer>
+<a class="peek" id="peek" href="#result" hidden></a>
+<script type="application/json" id="data">{{data}}</script>
+<script type="module" src="{{up}}assets/app.js"></script>
+</body>
+</html>

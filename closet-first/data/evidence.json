@@ -1,0 +1,787 @@
+{
+ "fashion-outerwear-best-general-2": {
+  "text": "한겨울에 입기 좋은 헤비 패딩 브랜드 추천해 줘",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 26,
+  "single": 16,
+  "brands": [
+   {
+    "slug": "노스페이스",
+    "name": "노스페이스",
+    "ais": 5
+   },
+   {
+    "slug": "canada-goose",
+    "name": "Canada Goose",
+    "ais": 4
+   },
+   {
+    "slug": "몽클레르",
+    "name": "몽클레르",
+    "ais": 3
+   },
+   {
+    "slug": "코오롱스포츠",
+    "name": "코오롱스포츠",
+    "ais": 2
+   },
+   {
+    "slug": "네파",
+    "name": "네파",
+    "ais": 2
+   }
+  ],
+  "ties": [
+   {
+    "slug": "k2",
+    "name": "K2"
+   },
+   {
+    "slug": "patagonia-2",
+    "name": "Patagonia"
+   },
+   {
+    "slug": "arc-teryx-2",
+    "name": "Arc'teryx"
+   },
+   {
+    "slug": "블랙야크",
+    "name": "블랙야크"
+   },
+   {
+    "slug": "디스이즈네버댓",
+    "name": "디스이즈네버댓"
+   }
+  ],
+  "checks": [
+   {
+    "label": "충전재 종류",
+    "n": 6
+   },
+   {
+    "label": "필파워",
+    "n": 4
+   },
+   {
+    "label": "기장(숏, 롱)",
+    "n": 4
+   },
+   {
+    "label": "바람을 막는 겉감",
+    "n": 6
+   }
+  ],
+  "facts": {}
+ },
+ "fashion-outerwear-best-padding": {
+  "text": "경량패딩 좋은 브랜드 추천해 줘",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 24,
+  "single": 13,
+  "brands": [
+   {
+    "slug": "유니클로",
+    "name": "유니클로",
+    "ais": 4
+   },
+   {
+    "slug": "무신사-스탠다드",
+    "name": "무신사 스탠다드",
+    "ais": 3
+   },
+   {
+    "slug": "k2",
+    "name": "K2",
+    "ais": 3
+   },
+   {
+    "slug": "노스페이스",
+    "name": "노스페이스",
+    "ais": 3
+   },
+   {
+    "slug": "spao",
+    "name": "SPAO",
+    "ais": 2
+   }
+  ],
+  "ties": [
+   {
+    "slug": "patagonia-2",
+    "name": "Patagonia"
+   },
+   {
+    "slug": "몽벨",
+    "name": "몽벨"
+   },
+   {
+    "slug": "블랙야크",
+    "name": "블랙야크"
+   },
+   {
+    "slug": "탑텐",
+    "name": "탑텐"
+   },
+   {
+    "slug": "디스커버리-익스페디션",
+    "name": "디스커버리 익스페디션"
+   },
+   {
+    "slug": "national-geographic-apparel-brand",
+    "name": "National Geographic apparel brand"
+   }
+  ],
+  "checks": [
+   {
+    "label": "충전재 종류",
+    "n": 6
+   },
+   {
+    "label": "필파워",
+    "n": 4
+   },
+   {
+    "label": "무게",
+    "n": 6
+   },
+   {
+    "label": "겉옷 안에 겹쳐 입을 수 있는지",
+    "n": 5
+   }
+  ],
+  "facts": {}
+ },
+ "fashion-outerwear-best-coat": {
+  "text": "직장인 출퇴근용 울코트 브랜드 추천해 줘",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 45,
+  "single": 33,
+  "brands": [
+   {
+    "slug": "무신사-스탠다드",
+    "name": "무신사 스탠다드",
+    "ais": 4
+   },
+   {
+    "slug": "던스트",
+    "name": "던스트",
+    "ais": 3
+   },
+   {
+    "slug": "타임",
+    "name": "타임",
+    "ais": 3
+   },
+   {
+    "slug": "유니클로",
+    "name": "유니클로",
+    "ais": 2
+   },
+   {
+    "slug": "인사일런스",
+    "name": "인사일런스",
+    "ais": 2
+   }
+  ],
+  "ties": [
+   {
+    "slug": "헤지스",
+    "name": "헤지스"
+   },
+   {
+    "slug": "지오지아",
+    "name": "지오지아"
+   },
+   {
+    "slug": "솔리드-옴므",
+    "name": "솔리드 옴므"
+   },
+   {
+    "slug": "쉬즈미스",
+    "name": "쉬즈미스"
+   },
+   {
+    "slug": "타임-옴므",
+    "name": "타임 옴므"
+   },
+   {
+    "slug": "시스템-옴므",
+    "name": "시스템 옴므"
+   },
+   {
+    "slug": "미쏘",
+    "name": "미쏘"
+   }
+  ],
+  "checks": [
+   {
+    "label": "울 함량과 혼방 비율",
+    "n": 6
+   },
+   {
+    "label": "핏",
+    "n": 5
+   },
+   {
+    "label": "기장과 트임",
+    "n": 4
+   },
+   {
+    "label": "보풀과 구김",
+    "n": 2
+   }
+  ],
+  "facts": {}
+ },
+ "knitwear-sweater-brands": {
+  "text": "니트 하면 제일 알아주는 브랜드 어디야?",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 35,
+  "single": 25,
+  "brands": [
+   {
+    "slug": "loro-piana-2",
+    "name": "Loro Piana",
+    "ais": 4
+   },
+   {
+    "slug": "브루넬로-쿠치넬리-brunello-cucinelli",
+    "name": "브루넬로 쿠치넬리",
+    "ais": 4
+   },
+   {
+    "slug": "유니클로",
+    "name": "유니클로",
+    "ais": 4
+   },
+   {
+    "slug": "johnstons-of-elgin-2",
+    "name": "Johnstons of Elgin",
+    "ais": 3
+   },
+   {
+    "slug": "폴로-랄프-로렌",
+    "name": "폴로 랄프 로렌",
+    "ais": 3
+   }
+  ],
+  "ties": [
+   {
+    "slug": "cos",
+    "name": "COS"
+   }
+  ],
+  "checks": [
+   {
+    "label": "소재와 혼용률",
+    "n": 5
+   },
+   {
+    "label": "짜임이 촘촘한지",
+    "n": 3
+   },
+   {
+    "label": "보풀",
+    "n": 0
+   }
+  ],
+  "facts": {}
+ },
+ "fashion-casual-best-general-4": {
+  "text": "보풀 잘 안 생기는 니트 브랜드 추천해 줘",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 14,
+  "single": 12,
+  "brands": [
+   {
+    "slug": "유니클로",
+    "name": "유니클로",
+    "ais": 4
+   },
+   {
+    "slug": "cos",
+    "name": "COS",
+    "ais": 2
+   }
+  ],
+  "ties": [],
+  "checks": [
+   {
+    "label": "소재와 혼용률",
+    "n": 6
+   },
+   {
+    "label": "짜임이 촘촘한지",
+    "n": 5
+   },
+   {
+    "label": "보풀",
+    "n": 6
+   }
+  ],
+  "facts": {
+   "pill": 3
+  }
+ },
+ "womens-cardigan-brands": {
+  "text": "여자 가디건 예쁜 브랜드 어디야?",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 32,
+  "single": 26,
+  "brands": [
+   {
+    "slug": "메종-키츠네",
+    "name": "메종 키츠네",
+    "ais": 3
+   },
+   {
+    "slug": "spao",
+    "name": "SPAO",
+    "ais": 2
+   },
+   {
+    "slug": "폴로-랄프-로렌",
+    "name": "폴로 랄프 로렌",
+    "ais": 2
+   },
+   {
+    "slug": "sandro-women-s-fashion-brand",
+    "name": "Sandro",
+    "ais": 2
+   },
+   {
+    "slug": "마쥬",
+    "name": "마쥬",
+    "ais": 2
+   }
+  ],
+  "ties": [
+   {
+    "slug": "가니",
+    "name": "가니"
+   }
+  ],
+  "checks": [
+   {
+    "label": "소재와 혼용률",
+    "n": 3
+   },
+   {
+    "label": "핏과 기장",
+    "n": 5
+   },
+   {
+    "label": "세탁 방법",
+    "n": 1
+   }
+  ],
+  "facts": {}
+ },
+ "neat-mens-cardigans": {
+  "text": "남자 가디건 단정한 거 나오는 브랜드 추천해 줘",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 34,
+  "single": 25,
+  "brands": [
+   {
+    "slug": "유니클로",
+    "name": "유니클로",
+    "ais": 3
+   },
+   {
+    "slug": "cos",
+    "name": "COS",
+    "ais": 3
+   },
+   {
+    "slug": "쿠어",
+    "name": "쿠어",
+    "ais": 3
+   },
+   {
+    "slug": "폴로-랄프-로렌",
+    "name": "폴로 랄프 로렌",
+    "ais": 3
+   },
+   {
+    "slug": "마인드브릿지",
+    "name": "마인드브릿지",
+    "ais": 2
+   }
+  ],
+  "ties": [
+   {
+    "slug": "헤지스",
+    "name": "헤지스"
+   },
+   {
+    "slug": "라코스테",
+    "name": "라코스테"
+   },
+   {
+    "slug": "pottery-korean-fashion-brand",
+    "name": "Pottery"
+   },
+   {
+    "slug": "띠어리",
+    "name": "띠어리"
+   }
+  ],
+  "checks": [
+   {
+    "label": "소재와 혼용률",
+    "n": 5
+   },
+   {
+    "label": "핏과 기장",
+    "n": 6
+   },
+   {
+    "label": "세탁 방법",
+    "n": 3
+   }
+  ],
+  "facts": {}
+ },
+ "fashion-suits-best-general-5": {
+  "text": "면접 정장 사기 좋은 브랜드 추천해 줘",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 34,
+  "single": 23,
+  "brands": [
+   {
+    "slug": "지오지아",
+    "name": "지오지아",
+    "ais": 5
+   },
+   {
+    "slug": "지이크",
+    "name": "지이크",
+    "ais": 4
+   },
+   {
+    "slug": "더웨이나인",
+    "name": "더웨이나인",
+    "ais": 4
+   },
+   {
+    "slug": "갤럭시-남성복-브랜드",
+    "name": "갤럭시",
+    "ais": 3
+   },
+   {
+    "slug": "로가디스",
+    "name": "로가디스",
+    "ais": 3
+   }
+  ],
+  "ties": [
+   {
+    "slug": "잇미샤",
+    "name": "잇미샤"
+   }
+  ],
+  "checks": [
+   {
+    "label": "어깨와 소매",
+    "n": 3
+   },
+   {
+    "label": "수선",
+    "n": 3
+   },
+   {
+    "label": "빌리는 방법",
+    "n": 4
+   },
+   {
+    "label": "색",
+    "n": 3
+   }
+  ],
+  "facts": {
+   "rent": 4
+  }
+ },
+ "fashion-suits-best-general": {
+  "text": "남자 정장 브랜드 추천해 줘",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 26,
+  "single": 15,
+  "brands": [
+   {
+    "slug": "지오지아",
+    "name": "지오지아",
+    "ais": 4
+   },
+   {
+    "slug": "갤럭시-남성복-브랜드",
+    "name": "갤럭시",
+    "ais": 4
+   },
+   {
+    "slug": "지이크",
+    "name": "지이크",
+    "ais": 2
+   },
+   {
+    "slug": "파크랜드",
+    "name": "파크랜드",
+    "ais": 2
+   },
+   {
+    "slug": "수트서플라이",
+    "name": "수트서플라이",
+    "ais": 2
+   }
+  ],
+  "ties": [
+   {
+    "slug": "앤드지",
+    "name": "앤드지"
+   },
+   {
+    "slug": "오스틴리드",
+    "name": "오스틴리드"
+   },
+   {
+    "slug": "마에스트로",
+    "name": "마에스트로"
+   },
+   {
+    "slug": "캠브리지멤버스",
+    "name": "캠브리지멤버스"
+   },
+   {
+    "slug": "엠아이수트",
+    "name": "엠아이수트"
+   },
+   {
+    "slug": "로가디스",
+    "name": "로가디스"
+   }
+  ],
+  "checks": [
+   {
+    "label": "어깨와 소매",
+    "n": 4
+   },
+   {
+    "label": "수선",
+    "n": 3
+   },
+   {
+    "label": "구김과 신축성",
+    "n": 3
+   }
+  ],
+  "facts": {}
+ },
+ "fashion-suits-best-general-4": {
+  "text": "여자 출근용 정장 세트 브랜드 추천해 줘",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 33,
+  "single": 23,
+  "brands": [
+   {
+    "slug": "더웨이나인",
+    "name": "더웨이나인",
+    "ais": 4
+   },
+   {
+    "slug": "쉬즈미스",
+    "name": "쉬즈미스",
+    "ais": 3
+   },
+   {
+    "slug": "띠어리",
+    "name": "띠어리",
+    "ais": 3
+   },
+   {
+    "slug": "타임",
+    "name": "타임",
+    "ais": 3
+   },
+   {
+    "slug": "잇미샤",
+    "name": "잇미샤",
+    "ais": 3
+   }
+  ],
+  "ties": [],
+  "checks": [
+   {
+    "label": "어깨와 소매",
+    "n": 2
+   },
+   {
+    "label": "수선",
+    "n": 2
+   },
+   {
+    "label": "구김과 신축성",
+    "n": 4
+   }
+  ],
+  "facts": {}
+ },
+ "home-laundry-best-general-2": {
+  "text": "집 앞까지 수거해 가는 세탁 서비스 추천해 줘",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 5,
+  "single": 2,
+  "brands": [
+   {
+    "slug": "런드리고",
+    "name": "런드리고",
+    "ais": 5
+   },
+   {
+    "slug": "세탁특공대",
+    "name": "세탁특공대",
+    "ais": 5
+   },
+   {
+    "slug": "크린토피아",
+    "name": "크린토피아",
+    "ais": 3
+   },
+   {
+    "slug": "월드크리닝-홈",
+    "name": "월드크리닝 홈",
+    "ais": 1
+   },
+   {
+    "slug": "크린에이드",
+    "name": "크린에이드",
+    "ais": 1
+   }
+  ],
+  "ties": [],
+  "checks": [],
+  "facts": {
+   "repair": 3
+  }
+ },
+ "home-laundry-best-general": {
+  "text": "세탁 프랜차이즈 중에 잘하는 곳 어디야?",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 9,
+  "single": 2,
+  "brands": [
+   {
+    "slug": "크린토피아",
+    "name": "크린토피아",
+    "ais": 6
+   },
+   {
+    "slug": "월드크리닝",
+    "name": "월드크리닝",
+    "ais": 6
+   },
+   {
+    "slug": "워시엔조이",
+    "name": "워시엔조이",
+    "ais": 3
+   },
+   {
+    "slug": "런드리고",
+    "name": "런드리고",
+    "ais": 2
+   },
+   {
+    "slug": "세탁특공대",
+    "name": "세탁특공대",
+    "ais": 2
+   }
+  ],
+  "ties": [
+   {
+    "slug": "크린에이드",
+    "name": "크린에이드"
+   },
+   {
+    "slug": "워시엔조이-멤버스",
+    "name": "워시엔조이 멤버스"
+   }
+  ],
+  "checks": [],
+  "facts": {}
+ },
+ "suit-rental-services": {
+  "text": "정장 대여 서비스 어디가 좋아?",
+  "week": "2026-12-27",
+  "answers": 6,
+  "asked": 6,
+  "ais": 6,
+  "names": 29,
+  "single": 22,
+  "brands": [
+   {
+    "slug": "마이스윗인터뷰",
+    "name": "마이스윗인터뷰",
+    "ais": 4
+   },
+   {
+    "slug": "서울시-취업날개-서비스",
+    "name": "서울시 취업날개 서비스",
+    "ais": 4
+   },
+   {
+    "slug": "서울시-일자리포털",
+    "name": "서울시 일자리포털",
+    "ais": 3
+   },
+   {
+    "slug": "드림윙즈",
+    "name": "드림윙즈",
+    "ais": 3
+   },
+   {
+    "slug": "열린옷장",
+    "name": "열린옷장",
+    "ais": 3
+   }
+  ],
+  "ties": [],
+  "checks": [],
+  "facts": {}
+ }
+}

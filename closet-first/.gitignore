@@ -1,0 +1,4 @@
+__pycache__/
+.env
+# build.py 가 만드는 결과물
+docs/
